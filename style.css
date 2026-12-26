@@ -1,0 +1,93 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+}
+
+img {
+    width: 100%;
+}
+
+.wrapper {
+    height: 100vh;
+    background-image: url(img/img1.jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.celebration {
+    font-family: "Kablammo", system-ui;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.celebration__content {
+    margin-bottom: 20px;
+}
+
+
+.celebration__img-wrap {
+    width: 200px;
+    height: 200px;
+    border: 2px solid white;
+    overflow: hidden;
+    border-radius: 50%;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+
+
+.celebratiom__img {
+    height: 100%;
+    object-fit: cover;
+}
+
+.poem {
+    background-color: #8FD5D6;
+    padding: 20px;
+    color: white;
+    border: 2px solid white;
+    border-radius: 15%;
+}
+
+
+.title {
+    margin-top: 0;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+.poem__text {
+    font-weight: 400;
+    font-style: normal;
+}
+
+.link {
+    background-color: #8FD5D6;
+    color: white;
+    padding: 20px;
+    text-decoration: none;
+    border-radius: 30%;
+    border: 2px solid white;
+}
+
+.link:hover {
+    background-color: #6eccce;
+}
